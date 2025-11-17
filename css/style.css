@@ -1,0 +1,32 @@
+/* style.css */
+
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar tweaks */
+.navbar {
+  margin-bottom: 20px;
+}
+
+/* Hero section */
+header {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #ccc;
+}
+
+/* Form styling */
+form {
+  max-width: 600px;
+  margin: auto;
+}
